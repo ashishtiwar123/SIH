@@ -1,0 +1,103 @@
+/* Import Tailwind */
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+
+/* Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap");
+
+/* =========================================
+   🎨 Theme Variables
+   ========================================= */
+:root {
+  --background: hsl(210, 40%, 98%);
+  --foreground: hsl(210, 40%, 8%);
+  --card: hsl(0, 0%, 100%);
+  --card-foreground: hsl(210, 40%, 8%);
+  --primary: hsl(221, 83%, 53%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(152, 76%, 45%);
+  --secondary-foreground: hsl(0, 0%, 100%);
+  --accent: hsl(199, 89%, 48%);
+  --accent-foreground: hsl(0, 0%, 100%);
+  --destructive: hsl(0, 84%, 60%);
+  --destructive-foreground: hsl(0, 0%, 100%);
+  --muted: hsl(210, 40%, 96%);
+  --muted-foreground: hsl(210, 40%, 45%);
+  --border: hsl(210, 40%, 88%);
+  --input: hsl(210, 40%, 88%);
+  --ring: hsl(221, 83%, 53%);
+  --radius: 0.5rem;
+  --font-sans: 'Inter', system-ui, sans-serif;
+}
+
+/* Dark Mode */
+.dark {
+  --background: hsl(0, 0%, 5%);
+  --foreground: hsl(0, 0%, 95%);
+  --card: hsl(228, 10%, 12%);
+  --card-foreground: hsl(0, 0%, 95%);
+  --primary: hsl(221, 83%, 53%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(152, 76%, 45%);
+  --secondary-foreground: hsl(0, 0%, 100%);
+  --accent: hsl(199, 89%, 48%);
+  --accent-foreground: hsl(0, 0%, 100%);
+  --destructive: hsl(0, 84%, 60%);
+  --destructive-foreground: hsl(0, 0%, 100%);
+  --muted: hsl(0, 0%, 12%);
+  --muted-foreground: hsl(210, 3%, 65%);
+  --border: hsl(210, 5%, 20%);
+  --input: hsl(208, 28%, 22%);
+  --ring: hsl(221, 83%, 53%);
+}
+
+/* =========================================
+   🌊 Custom Utilities
+   ========================================= */
+.ocean-gradient {
+  background: linear-gradient(
+    135deg,
+    hsl(var(--primary)) 0%,
+    hsl(var(--secondary)) 100%
+  );
+}
+
+.stats-card {
+  transition: all 0.2s ease-in-out;
+}
+
+.stats-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px -3 rgba(0,0,0,0.1),
+              0 4px 6px -2 rgba(0,0,0,0.05);
+}
+
+/* =========================================
+   🟢 Global Styles
+   ========================================= */
+body {
+  font-family: var(--font-sans);
+  background-color: var(--background);
+  color: var(--foreground);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Buttons */
+.btn-primary {
+  @apply bg-primary text-primary-foreground px-5 py-2 rounded-lg font-semibold shadow-md hover:opacity-90 transition;
+}
+
+.btn-secondary {
+  @apply bg-secondary text-secondary-foreground px-5 py-2 rounded-lg font-semibold shadow-md hover:opacity-90 transition;
+}
+
+.btn-outline {
+  @apply border-2 border-primary text-primary-foreground px-5 py-2 rounded-lg font-semibold hover:bg-primary hover:text-white transition;
+}
+
+/* Cards */
+.card {
+  @apply bg-card text-card-foreground rounded-xl shadow-md p-6 transition hover:shadow-xl;
+}

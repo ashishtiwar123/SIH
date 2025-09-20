@@ -1,0 +1,128 @@
+/* Tailwind v4 base imports */
+@import "tailwindcss";
+
+/* Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap");
+
+/* =========================================
+   🎨 Theme Variables (Updated & Vibrant)
+   ========================================= */
+@layer base {
+  :root {
+    --background: 210 40% 98%;
+    --foreground: 210 40% 8%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 210 40% 8%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 40% 8%;
+
+    /* 🌟 Vibrant brand colors */
+    --primary: 221 83% 53%;           /* Bright Blue */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 152 76% 45%;         /* Brighter Green */
+    --secondary-foreground: 0 0% 100%;
+
+    --accent: 199 89% 48%;            /* Teal */
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;         /* Red */
+    --destructive-foreground: 0 0% 100%;
+
+    --muted: 210 40% 96%;
+    --muted-foreground: 210 40% 45%;
+
+    --border: 210 40% 88%;
+    --input: 210 40% 88%;
+    --ring: 221 83% 53%;              /* Matches primary */
+
+    /* Charts */
+    --chart-1: 221 83% 53%;
+    --chart-2: 152 76% 45%;
+    --chart-3: 42 93% 56%;
+    --chart-4: 199 89% 48%;
+    --chart-5: 341 75% 51%;
+
+    /* Sidebar */
+    --sidebar: 210 40% 98%;
+    --sidebar-foreground: 210 40% 8%;
+    --sidebar-primary: 221 83% 53%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 210 40% 96%;
+    --sidebar-accent-foreground: 221 83% 53%;
+    --sidebar-border: 210 40% 88%;
+    --sidebar-ring: 221 83% 53%;
+
+    /* Fonts */
+    --font-sans: Inter, system-ui, sans-serif;
+    --font-serif: Georgia, serif;
+    --font-mono: Menlo, monospace;
+
+    /* Radius */
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 0 0% 5%;
+    --foreground: 0 0% 95%;
+
+    --card: 228 10% 12%;
+    --card-foreground: 0 0% 95%;
+
+    --popover: 0 0% 5%;
+    --popover-foreground: 0 0% 95%;
+
+    /* Vibrant but readable in dark */
+    --primary: 221 83% 53%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 152 76% 45%;
+    --secondary-foreground: 0 0% 100%;
+
+    --accent: 199 89% 48%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --muted: 0 0% 12%;
+    --muted-foreground: 210 3% 65%;
+
+    --border: 210 5% 20%;
+    --input: 208 28% 22%;
+    --ring: 221 83% 53%;
+
+    /* Sidebar */
+    --sidebar: 228 10% 12%;
+    --sidebar-foreground: 0 0% 95%;
+    --sidebar-primary: 221 83% 53%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 206 70% 15%;
+    --sidebar-accent-foreground: 221 83% 53%;
+    --sidebar-border: 206 16% 30%;
+    --sidebar-ring: 221 83% 53%;
+  }
+}
+
+/* =========================================
+   🌊 Custom Utilities
+   ========================================= */
+.ocean-gradient {
+  background: linear-gradient(
+    135deg,
+    hsl(var(--primary)) 0%,
+    hsl(var(--secondary)) 100%
+  );
+}
+
+.stats-card {
+  transition: all 0.2s ease-in-out;
+}
+
+.stats-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px -3px rgba(0, 0, 0, 0.1),
+    0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
